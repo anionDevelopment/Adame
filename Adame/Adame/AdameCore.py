@@ -847,6 +847,7 @@ IDS-process:{ids_is_running_as_string}
             previous_config.set(self.__configuration_section_general, self.__configuration_section_general_key_logtargetfolder, "")
             self.__save_configfile(configuration_file, previous_config)
 
+    @GeneralUtilities.check_arguments
     def __migrate_to_v_2_1_0(self, configuration_file: str, previous_config: configparser.ConfigParser) -> None:
         # The key "prescript" was executed before the container-start and the key "postscript" was executed after the container-stop.
         # Since v2.1.0 there are dedicated keys for before and after the container-start and before and after the container-stop.

@@ -9,7 +9,8 @@ The details can be found [here](https://github.com/anionDevelopment/Adame/tree/m
 
 ## Reference
 
-The Adame-reference can be found [here](./Adame/Other/Reference/ReferenceContent).
+The Adame-reference can be found [here](./Adame/Other/Reference/ReferenceContent/index.md).
+Further information about the codeunit can be found in the [ReadMe-file of the codeunit](./Adame/ReadMe.md).
 
 ## Build
 
