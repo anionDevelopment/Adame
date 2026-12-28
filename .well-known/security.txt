@@ -1,3 +1,6 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
 # If you would like to report a security issue
 # you may report it to:
 Contact: mailto:marius.goecke@gmail.com
@@ -5,3 +8,20 @@ Expires: 2029-12-31T23:59:59.999
 Encryption: https://raw.githubusercontent.com/anionDev/anionDev/main/PublicKeys/PGP-Key.txt
 Preferred-Languages: en, de
 Canonical: https://raw.githubusercontent.com/anionDevelopment/Adame/main/.well-known/security.txt
+
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvVGQBLyIDHMspke4cqOMNHa+Jy8FAmsVc4kACgkQcqOMNHa+
+Jy93rQ/9EDNFl4W7Glo6QFKV5+t1z/4a6m2k8+z6I/kjJ41po55902FX67A2r1EY
+0W4R28qPAvHm0mHfsNTAkq0p2nyl7QlFldZ8SQQyXLer4PdWNOVA+T3lRuosY6Yz
+F52BTy2oT86lvNVXYna6ogeB9kaZGAoG+c0yMFbjkKhTWRpcjMBCZLLGuAVTbucP
+9P2cUrI3eIxkYMxOJ6MQPOuB/JpD6V/eYWtmQHuXVNEUzGrwJKMqL+BmnagJ3sdf
+m2pkC7f58HNEuy/csCUcz/Pl6lqRP0NvnorkWWjY0KegQRSo0OQV4YV0MSXsh3PA
+n6J13eGLLALQzxSj25Hau3LIHf215eOz5CnUt1WDO1MiYTzWoOFP5dHWjyPbHxq4
+eSWRtnoCX3q9Tr5ER6u0TwcUJgbYlAmSgTibInTssMOtFET7w7fu2t9rcF3Lxuh5
+lwRYTDrUuFxjxZ8wQ1biGAf0X0q9npNjeYdXKqojSFEFmKEn63ijxbYhnQoNtkEW
+jnhYNDNRN0iV2lCxS/GvhN7xNnlygcFzTQlP7sbr79J1cLg21IfeiS4gxOPBE0pX
+OURWFCkgIy+dkxHBS3E8IJVNb1c3nuyJRSQu/LsO31Tai/MXf24BO4tf2pmgkq43
+ueJ/XAamrdp7o5etcMIEy14r+jjttvRZpj0DyfVmw/6/7xNgBM0=
+=ZilF
+-----END PGP SIGNATURE-----

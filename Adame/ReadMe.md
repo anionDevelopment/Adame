@@ -9,7 +9,8 @@ The details can be found [here](https://github.com/anionDevelopment/Adame/tree/m
 
 ## Reference
 
-The Adame-reference can be found [here](./Adame/Other/Reference/ReferenceContent).
+The Adame-reference can be found [here](./Other/Reference/ReferenceContent/index.md).
+The requirements to build the codeunit can be found in the [hints](./Other/Reference/ReferenceContent/Hints.md).
 
 ## Build
 
@@ -17,13 +18,13 @@ This product requires to use `scbuildcodeunits` implemented/provided by [ScriptC
 
 ## Changelog
 
-See the [Changelog-folder](./Other/Resources/Changelog).
+See the [Changelog-folder](../Other/Resources/Changelog).
 
 ## Contribute
 
 Contributions are always welcome.
 
-This product has the contribution-requirements defines by [DefaultOpenSourceContributionProcess](https://projects.aniondev.de/PublicProjects/Common/ProjectTemplates/-/blob/main/Conventions/Contributing/DefaultOpenSourceContributionProcess/DefaultOpenSourceContributionProcess.md).
+This product has the contribution-requirements defined by [DefaultOpenSourceContributionProcess](https://projects.aniondev.de/PublicProjects/Common/ProjectTemplates/-/blob/main/Conventions/Contributing/DefaultOpenSourceContributionProcess/DefaultOpenSourceContributionProcess.md).
 
 ## Repository-structure
 
@@ -39,4 +40,4 @@ This product follows the [SemVerPractise](https://projects.aniondev.de/PublicPro
 
 ## License
 
-See [License.txt](./License.txt) for license-information.
+See [License.txt](../License.txt) for license-information.

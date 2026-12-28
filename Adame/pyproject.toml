@@ -1,14 +1,14 @@
 [build-system]
-requires = ["setuptools >= 82.0.1"]
+requires = ["setuptools==84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "Adame"
-version = "2.0.7"
+version = "2.1.0"
 description = "Adame is a tool to manage docker-applications as part in a Linux-environment."
 readme = { file = "ReadMe.md", content-type = "text/markdown" }
 requires-python = ">=3.10"
-license = "MIT"
+license = "GPL-3.0-only"
 keywords = ["release", "build", "management"]
 authors = [
     { name = "Marius Göcke", email = "marius.goecke@gmail.com" },
@@ -29,7 +29,7 @@ dependencies = [
     "packaging>=25.0.0",
     "psutil>=7.2.2",
     "PyYAML>=6.0.3",
-    "ScriptCollection>=5.0.2",
+    "ScriptCollection>=5.0.7",
 ]
 
 [project.urls]
